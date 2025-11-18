@@ -1,0 +1,951 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 4500px;
+    width: 100%;
+    background-color: #dadada;
+    perspective: 600px;
+}
+.container0{
+    height: 170px;
+    width: 100%;
+}
+.container1{
+    width: 100%;
+    height: 30px;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+.container1 div ul{
+     display: flex;
+     padding: 5px 50px ;
+     list-style: none;
+}
+.container0 .container1 div ul li a{
+    padding: 0 14px;
+    color: black;
+    text-decoration: none;
+}
+.container0 .line{
+    width: 100%;
+    height: 2px;
+    background-color: orange;
+}
+.container0 .container1 div ul li{
+    position: relative;
+}
+.container0 .container1 div ul li a::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 2px solid rgb(242, 132, 6);
+    border-top:transparent ;
+    border-bottom: transparent;
+    border-left: transparent;
+    transform:scaleY(0) ;
+    transform-origin: bottom;
+    transition: 1s;
+    margin: 0px 5px;
+}
+.container0 .container1 div ul li a::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 2px solid rgb(242, 132, 6);
+    border-top:transparent ;
+    border-bottom: transparent;
+    border-right: transparent;
+    transform:scaleY(0) ;
+    transform-origin: top;
+    transition: 1s;
+}
+.container1 div UL li a:hover::after{
+    transform: scaleY(1);
+}
+.container1 div UL li a:hover::before{
+    transform: scaleY(1);
+}
+.container1 div ul li a .icon:hover{
+    transform: rotateY(360deg);
+    color: rgb(255, 166, 0);
+    transition: 0.2s;
+}
+.second{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    padding: 0px 0px;
+}
+.second1{
+    width: 180px;
+    height: 150px;
+}
+.second1 img{
+    max-width: 100%;
+    max-height: 90%;
+    margin-top: 15px;
+}
+.second2{
+     width: 550px;
+    height: 70px;
+    margin-top: 40px;
+    margin-left: 120px;
+    position: relative;
+}
+.second2 a{
+    text-transform:capitalize;
+    font-size: 20px;
+    text-decoration: none;
+    color: black;
+    padding: 10px 15px;
+    position: relative;
+}
+.second .second2 a::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 104%;
+    height: 100%;
+    border: 2px solid rgb(255, 136, 0);
+    border-left:transparent ;
+    border-right: transparent;
+    transform:scaleX(0) ;
+    transform-origin: left;
+    transition: 0.5s;
+}
+.second2 a:hover::after{
+    transform:scaleX(1) ;
+}
+.second .second2 a::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 107%;
+    border: 2px solid rgb(242, 132, 6);
+    border-top:transparent ;
+    border-bottom: transparent;
+    transform:scaleY(0) ;
+    transform-origin: bottom;
+    transition: 0.5s;
+}
+.second2 a:hover::before{
+    transform:scaleY(1) ;
+}
+.second2 a:hover{
+    color: orange;
+}
+ .second2  .drop-pages{
+    width: 300px;
+    padding: 15px;
+    display: flex;
+    background-color: #e0caa5;
+    justify-content: space-between;
+    position: absolute;
+    top: 45px;
+    left: -70%;
+    border-radius: 10px;
+    box-shadow: 1px 1px 2px #00000070, -1px -1px 2px #00000070;
+    transition: 1s;
+    visibility: hidden;
+    transform: scale(0, 0);
+    z-index: 5;
+    opacity: 1;
+}
+.second2 a:hover .drop-pages{
+    visibility: visible;
+    transform: scale(1,1);
+    opacity: 1;
+}
+.drop-pages ul {
+    list-style: none; 
+}
+.drop-pages ul:hover{
+   color: black;
+}
+
+.drop-pages ul li{
+    padding: 2px 0px;
+    color: black;
+}
+.drop-pages ul li:hover{
+     color: rgb(210, 137, 1);
+}
+
+.drop-pages .frist-li{
+    padding-bottom: 2px;
+    color: rgb(91, 91, 91);  
+}
+.drop-pages .frist-li:hover{
+    color: rgb(91, 91, 91);
+}
+.drop-pages ul hr{
+    width: 50px;
+    margin-bottom: 10px;
+    color: rgb(192, 187, 187);
+}
+
+
+
+
+
+
+
+
+
+
+.second3{
+     width: 250px;
+     height: 70px;
+     margin-top: 30px;
+     padding-left: 80px;
+     position: relative;
+}
+.second3 a{
+    font-size: 20px;
+    text-decoration: none;
+    color: black;
+    padding: 0px 10px;
+}
+.second3 a i:hover{
+    color: rgb(250, 163, 1);
+}
+.second3 .div0::after{
+   content: "2";
+    width: 20px;
+    height: 20px;
+    background: rgb(255, 145, 0);
+    color: #fff;
+    line-height: 20px;
+    text-align: center;
+    border-radius: 50%;
+    position: absolute;
+    transition: 0.5s;
+    left: 99px;
+    top: -68px;
+}
+.second3 .div0:hover::after{
+     top: -75px;
+     transition: 0.5s;
+}
+.Third{
+    width: 100%;
+    height: 40px;
+    background-color: rgb(5, 3, 0);
+    position: relative;
+}
+.Third1{
+    position: absolute;
+    height: 100%;
+    width: 700px;
+    left: 480px;
+    margin-top: 5px;
+    font-size: 20px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+}
+.Third1 a{
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(241, 182, 6);
+}
+.Third1 a:hover{
+    letter-spacing: 2px; 
+    font-size: 20px;
+}
+.main{
+     width: 100%;
+    height: 90vh;
+    position: relative;
+}
+.mainimg{
+    width: 60%;
+    height: 100%;
+    background-image: url(../img/pngtree-defined-muscles-on-a-bodybuilder-during-bicep-training-with-weights-png-image_14337309.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-left: auto;
+}
+.main .maintext{
+    width: 30%;
+    height: 500px;
+    margin-top: -30rem;
+    margin-left: 150px;
+    text-align: center;
+    font-size: 30px;  
+}
+.maintext span{
+    font-family: 'Clicker Script', cursive;
+    color: orange;
+}
+.maintext h1{
+    padding: 20px 0px;
+}
+.maintext p{
+    font-size: 20px;
+    margin-top: 15px;
+}
+.maintext button{
+    margin-top: 50px;
+    padding: 20px;
+    border: 0.5px solid black;
+    border-radius: 15px;
+    background-color: orange;
+    color: black;
+    font-size: 20px;
+}
+.maintext button:hover{
+    color: orange;
+    background-color: black;
+    transition: 0.5s;
+}
+.Fashion{
+    width: 100%;
+    height: 70vh;
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.Fashion1 {
+    width: 25%;
+    height: 75%;
+    position: relative;
+    box-shadow : 0px -90px 90px -40px rgb(0, 0, 0)  inset ;
+    overflow: hidden;
+}
+.Fashion1 img{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    transition: 1s;
+    z-index: -1;
+}
+.Fashion1 .text{
+    color: rgb(255, 255, 255);
+    position: absolute;
+    width: 100%;
+    height: 30%;
+    bottom: 10px;
+    text-align: center;
+    font-size: 30px;
+    transform: translateY(55px);
+    transition: 1s;
+}
+.Fashion1 .text h2{
+    padding-bottom: 15px;
+    font-size: 40px;
+}
+.Fashion1 .text a{
+    text-decoration: none;
+    padding-bottom: 5px;
+    border-bottom: 3px solid orange;
+    color: rgb(248, 162, 2);
+    font-weight: 800;
+}
+.Fashion1:hover img  {
+    transition: 1s;
+    transform: scale(1.2);
+}
+/* ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+.Fashion1:hover .text{
+    transition: 1s;
+    transform: translateY(0px);
+}
+   .Fashion1 .text a:hover{
+    letter-spacing: 2px;
+}
+
+.sectiontwo{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Trending{
+    width: 95%;
+    height: 90%;
+    /* background-color: aquamarine; */
+  
+}
+.Trendingweek{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid black;
+}
+ .Trendingweek .text{
+    font-size: 25px;
+}
+ .Trendingweek .text2 a{
+    color: black;
+    padding: 5px 10px;
+    font-size: 30px;
+    text-decoration: none;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.Trendingweek .text2 .women2{
+    color: orange;
+     padding-bottom: 60px;
+    border-bottom: 6px orange solid;
+}
+.Trends-products{
+    width: 90%;
+    height: 530px;
+    margin-top: 50px;
+    margin-left: 43px;
+    position: absolute;
+    display: flex;
+    justify-content: space-around;
+}
+.Trends-products .Trend-product{
+    width: 22%;
+    height: 100%;
+    overflow: hidden;
+}
+.Trend-product div {
+    width: 100%;
+    height: 80%;
+    position: relative;
+}
+.Trend-product div  img{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+}
+.Trend-product .v1::after{
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    background-image: url(../img/778e65ad-9e62-4a7d-9a94-9ac180ee4229.jfif);
+    background-size: cover;
+    background-repeat: no-repeat;
+    transition: all ease  1s;
+    transform-style:preserve-3d;
+    transform: rotateY(90deg);
+    opacity: 0.5;
+}
+.Trend-product .v1:hover::after{
+    transform: rotateY(180deg);
+     opacity: 1;
+}
+
+.Trend-product div .icons{
+    position: absolute;
+    width: 50%;
+    height: 45px;
+    font-size: 30px;
+    background-color: #dec7a8;
+    top: 360px;
+    left: 80px;
+    display: flex;
+    justify-content: space-around;
+    visibility: hidden;
+    z-index: 5;
+    opacity: 0.1;
+}
+.Trend-product div .icons a{
+    color: black;
+    padding: 5px 10px;
+}
+.Trend-product div .icons a:hover{
+    color: #fff;
+    background-color: orange;
+}
+.Trend-product:hover .icons{
+    visibility: visible;
+    transform: translateY(-20%);
+    transition: 1s;
+    opacity: 1;
+}
+.Trend-product:hover .text a{
+    color: orange;
+}
+.Trend-product .text{
+    text-align: center;
+    color: black;
+    font-size: 30px;
+    padding-top: 10px;
+}
+.Trend-product .text a{
+    color: black;
+    text-decoration: none;
+}
+.Trend-product .text p{
+    margin-top: 15px;
+    font-size: 25px;
+   
+}
+.Trend-product .text span{
+     margin-left: 10px;
+    text-decoration: line-through;
+}
+
+
+
+
+
+
+
+
+/* ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////*/
+
+.Customer{
+    margin-top: 70px;
+    width: 100%;
+    height: 60vh;
+    background-color: rgb(241, 218, 175);
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    position: relative;
+} 
+.Customer h2{
+    font-size: 35px;
+}
+.Customer > p{
+    text-align: center;
+    width: 50%;
+    font-size: 20px;
+    letter-spacing: 0.5px;
+    line-height: 25px;
+}
+.Customer div img{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+.Customer > div{
+    display: flex;
+
+}
+.Petey{
+    padding-left: 20px;
+    margin-top: 15px;
+    font-size: 16px;
+    font-weight: bold;
+}
+.Petey h3{
+    padding-bottom: 5px;
+}
+.Customer .left{
+    top: 45%;
+    left: 10%;
+}
+.Customer a{
+     position: absolute;
+    font-size: 30px;
+}
+.Customer .right{
+    top: 45%;
+    left: 90%;
+}
+/*  //////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+.like{
+    position: relative;
+    margin-top: 10px;
+    width: 100%;
+    height: 100vh;
+}
+.like h2{
+   font-size: 40px;
+   margin-top: 50px;
+   margin-left: 42%;
+   position: absolute;
+}
+.like-products{
+    width: 90%;
+    height: 70%;
+    margin-top: 150px;
+    margin-left: 80px;
+    position: absolute;
+    display: flex;
+    justify-content: space-around;
+}
+.like-products .like-product{
+    width: 22%;
+    height: 100%;
+    overflow: hidden;
+}
+.like-product div {
+    width: 100%;
+    height: 80%;
+    position: relative;
+}
+.like-product div  img{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+}
+.like-product .v1::after{
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-image: url(../img/778e65ad-9e62-4a7d-9a94-9ac180ee4229.jfif);
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: 1;
+    opacity: 0;
+    transition: 1s;
+    transform: translateY(-75%);
+}
+.like-product .v1:hover::after{
+      transform: translateY(0);
+      opacity: 1;
+}
+.like-product div .icons{
+    position: absolute;
+    width: 50%;
+    height: 45px;
+    font-size: 30px;
+    background-color: #dec7a8;
+    top: 340px;
+    left: 80px;
+    display: flex;
+    justify-content: space-around;
+    visibility: hidden;
+    z-index: 5;
+    opacity: 0.1;
+}
+.like-product div .icons a{
+    color: black;
+    padding: 5px 10px;
+}
+.like-product div .icons a:hover{
+    color: #fff;
+    background-color: orange;
+}
+.like-product:hover .icons{
+    visibility: visible;
+    transform: translateY(-20%);
+    transition: 1s;
+    opacity: 1;
+}
+.like-product:hover .text a{
+    color: orange;
+}
+.like-product .text{
+    text-align: center;
+    color: black;
+    font-size: 30px;
+    padding-top: 20px;
+}
+.like-product .text a{
+    color: black;
+    text-decoration: none;
+}
+.like-product .text p{
+    margin-top: 15px;
+    font-size: 25px;
+}
+.like-product .text span{
+    margin-left: 10px;
+    text-decoration: line-through;
+}
+.like .shear {
+    position: relative;
+    font-size: 30px;
+}
+.like .shear .left{
+    position: absolute;
+    top:320px;
+    left: 50px;  
+}
+.like .shear .right{
+    position: absolute;
+    top: 320px;
+    right: 40px;
+}
+/* /////////////////////////////////////////////////////////////////////////////////// */
+.Latest{
+    width: 100%;
+    height: 800px;
+    background-color: rgb(226, 229, 228);
+    box-shadow: 1px 1px 2px #00000070, -1px -1px 2px #00000070;
+}
+.Latest .Latest-title{
+    text-align: center;
+    font-size: 35px;
+    padding-top: 30px;
+}
+.Latest .Latest-v {
+     width: 95%;
+     height: 90%;
+     margin-left: 40px;
+     display: flex;
+     justify-content: space-between;
+     align-items:end ;
+}
+.Latest .Latest-v1{
+    width: 30%;
+    height: 95%;
+}
+.Latest-v1 .v1-img{
+    width: 100%;
+    height: 60%;
+}
+.Latest-v1 .v1-img:hover{
+     transform: scale(1.1);
+}
+.Latest-v1 .text{
+    font-size: 25px;
+    margin-top: 10px;
+}
+.Latest-v1 .text .p1{
+    padding-top: 15px;
+}
+.Latest-v1 .text .p1 , .p2{
+    color: rgb(96, 96, 96);
+    font-size: 20px;
+}
+.Latest-v1 .text .a1 , .a2{
+    display: block;
+    color: black;
+}
+.Latest-v1 .text .a1{
+    text-decoration: none;
+    padding: 30px 0px;
+}
+.Latest-v1 .text .a2{
+    padding: 40px 0px;
+    width: 125px;
+}
+.Latest-v1:hover .a1{
+    color: orange;
+}
+.a2:hover {
+    transform: scale(1.1);
+}
+/* ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+.money{
+    width: 100%;
+    height: 250px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.money .icon{
+    margin-top: 50px;
+    width: 250px;
+    height: 200px;
+}
+.icon div{
+    overflow: hidden;
+    width: 250px;
+    height: 46px;
+}
+.icon a{
+    font-size: 40px;
+    color: rgb(112, 111, 111);
+   margin-left: 90px;
+   padding-top: 30px;
+}
+.icon a .truck2{
+     transform: translateY(50px);
+}
+.icon a:hover  .truck2{
+    transform: translateY(-47px);
+    transition: 0.1s;
+    color: black;
+}
+.money .icon h3 , .title{
+   text-align: center;
+}
+.money .icon h3{
+    font-size: 20px;
+    margin-top: 30px;
+}
+.money .icon p{
+    padding-top: 10px;
+}
+/* //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+.end{
+    width: 100%;
+    height: 620px;
+    background-color: #000000;
+}
+.end .v0{
+    width: 85%;
+    height: 100%;
+    margin: auto;
+}
+.end .v0 .v1 , .v2 , .v3 {
+    width: 100%;
+    height: 150px;
+}
+.end .v0 .v1{
+    height: 120px;
+    display: flex;
+    border-bottom: 0.2px solid rgb(129, 125, 125);
+}
+.v1 .v1-text{
+    height: 100%;
+    width: 30%;
+    color: #fff;
+}
+.v1 .v1-text h2{
+    padding-top: 20px;
+    font-size: 27px;
+    position: relative;
+}
+.v1 .v1-text p{
+    margin-left: -40px;
+    margin-top: 20px;
+    font-size: 18px;
+}
+.v0 .v1 .Subscribe{
+    width: 50%;
+    height: 100%;
+}
+.v0 .v1 .Subscribe #email{
+    width: 400px;
+    height: 55px;
+    margin-top: 35px;
+    margin-left: 60px;
+    font-size: 24px;
+}
+.v0 .v1 .Subscribe h3{
+    border: #000000 1px solid;
+    width: 150px;
+    height: 55px;
+    margin-left: 472px;
+    margin-top: -54px;
+    padding: 8px 10px;
+    font-size: 30px;
+    color: #fff;
+    background-color: red;
+}
+.v0 .v1 .Subscribe a{
+    text-decoration: none;
+}
+.v0 .v1 .Subscribe h3:hover{
+   transform: scale(1.1);
+}
+.v1 .v1-icons{
+    margin-top: 45px;
+    margin-left: 100px;
+    width: 150px;
+    height: 50px;
+}
+.v1 .v1-icons a{
+    color: #fff;
+    font-size: 27px;
+    opacity: 0.7;
+    margin-left: 9px;
+}
+.v1 .v1-icons a:hover{
+    color: rgb(255, 255, 255);
+    opacity: 1;
+}
+.end .v0 .v2{
+    margin-top: 50px;
+    height: 350px;
+    display: flex;
+    border-bottom: 0.2px solid rgb(129, 125, 125);
+}
+.v2 .v2-img{
+    width: 190px;
+    height: 60px;
+    margin-right: 70px;   
+}
+.v2 .v2-list{
+    margin-left: 50px;
+    width: 220px;
+    min-height: 300px;
+}
+.v2 .v2-list h3{
+    font-size: 25px;
+    color: #fff;
+    margin-bottom: 30px;
+}
+.v2 .v2-list a{
+    color: #fff;
+    opacity: 0.7;
+    text-decoration: none;
+    display: block;
+    font-size: 20px;
+    margin: 15px 0px;
+}
+.v2 .v2-list a:hover{
+    text-decoration: underline;
+}
+.end .v0 .v3{
+    height: 100px;
+    color: #fff;
+}
+.end .v0 .v3 p{
+    text-align: center;
+    padding-top: 30px;
+    font-size: 17px;
+    opacity: 0.8;
+}
+
+.end .v0 .v3 a{
+    color: red;
+    text-decoration: none;
+    text-transform: capitalize;
+    padding-left:5px;
+}
+.end .v0 .v3 a:hover{
+    text-decoration: underline;
+    letter-spacing: 1px;
+    opacity: 1;
+}
+.end .v0 .v3 span i{
+     font-size: 10px;
+     padding: 0px 5px;
+     animation-name: change;
+    animation-duration: 0.5s;
+    animation-iteration-count: infinite;
+}
+@keyframes  change
+{
+    0% {color:rgb(59, 2, 2);    }
+
+    25% { color: rgb(98, 4, 4);  }
+   
+    50% {color: rgb(153, 5, 5); }
+
+    75% { color: rgb(188, 9, 9);  }
+                          
+    100% { color: rgb(255, 1, 1); transform: scale(2.2);}
+}
+
+
+
+
+
+
+
+
+
+
+
+/* ////////////////////////////////////////////////////////////////////////////////////////////////////////// */
